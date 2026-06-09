@@ -1,0 +1,11 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom small helpers to match the TailAdmin look */
+:root{
+  --brand: #4f46e5;
+}
+
+/* subtle container shadow used as "soft" in templates */
+.shadow-soft{box-shadow:0 20px 60px -20px rgba(15,23,42,0.12)}
